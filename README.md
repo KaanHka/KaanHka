@@ -2,10 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=2C9BC4&center=true&vCenter=true&width=560&lines=Selam%2C+ben+Kaan+%F0%9F%91%8B;Eskiden+kod+yazard%C4%B1m%E2%80%A6;%C5%9Eimdi+kod+yazd%C4%B1r%C4%B1yorum+%F0%9F%98%8E;Claude+Code%2C+Hermes%2C+OpenCode%E2%80%A6+hepsiyle+mesaideyim;Yapay+zek%C3%A2+i%C5%9Fimi+hen%C3%BCz+elimden+almad%C4%B1+%F0%9F%A4%96;Aram%C4%B1z%C4%B1+iyi+tutmaya+%C3%A7al%C4%B1%C5%9F%C4%B1yoruz+%F0%9F%A4%9D;Sunucu+d%C3%BC%C5%9Ferse+ilk+ben+uyan%C4%B1r%C4%B1m+%F0%9F%96%A5%EF%B8%8F;%C3%87ay+demliyken+deploy+at%C4%B1lmaz+%E2%98%95" alt="Yazılım · sunucu · yapay zekâ">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=2C9BC4&center=true&vCenter=true&width=560&lines=Selam%2C+ben+Kaan+%F0%9F%91%8B;Eskiden+kod+yazard%C4%B1m%E2%80%A6;%C5%9Eimdi+kod+yazd%C4%B1r%C4%B1yorum+%F0%9F%98%8E;Claude+Code%2C+Hermes%2C+OpenCode%E2%80%A6+hepsiyle+mesaideyim;Yapay+zek%C3%A2+i%C5%9Fimi+hen%C3%BCz+elimden+almad%C4%B1+%F0%9F%A4%96;Aram%C4%B1z%C4%B1+iyi+tutmaya+%C3%A7al%C4%B1%C5%9F%C4%B1yoruz+%F0%9F%A4%9D;Sunucu+d%C3%BC%C5%9Ferse+ilk+ben+uyan%C4%B1r%C4%B1m+%F0%9F%96%A5%EF%B8%8F;%C3%87ay+demliyken+deploy+at%C4%B1lmaz+%E2%98%95;Kendi+i%C3%A7in+yazd%C4%B1%C4%9F%C4%B1m%C4%B1+a%C3%A7%C4%B1k+kaynak+yap%C4%B1yorum+%F0%9F%8C%B1" alt="Yazılım · sunucu · yapay zekâ">
 
 <a href="https://hkasoft.com"><img src="https://img.shields.io/badge/hkasoft.com-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hkasoft.com"></a>
 <a href="mailto:iletisim@hkasoft.com"><img src="https://img.shields.io/badge/iletisim@hkasoft.com-203a43?style=for-the-badge&logo=maildotru&logoColor=white" alt="Mail"></a>
+<a href="https://hkasoft.com/acik-kaynak"><img src="https://img.shields.io/badge/açık%20kaynak-2C9BC4?style=for-the-badge&logo=github&logoColor=white" alt="Açık kaynak"></a>
 <img src="https://img.shields.io/badge/İstanbul-0f2027?style=for-the-badge&logo=googlemaps&logoColor=white" alt="İstanbul">
 
 </div>
@@ -14,17 +15,58 @@
 
 ### 🙋‍♂️ Kısaca ben
 
-İstanbul'dayım. 2018'de [HKASOFT](https://hkasoft.com)'u kurdum ve o günden beri işletmelere web sitesi, e-ticaret, mobil uygulama ve yazılım yapıyorum. Tasarımı da kodu da sunucusu da genelde benim elimden geçiyor; müşterinin tek muhatabı oluyorum, kod da işin sonunda onun oluyor.
+İstanbul'dayım. 2018'de [HKASOFT](https://hkasoft.com)'u kurdum. İşimiz iki ayaklı: işletmeler için **kurulmaya hazır iş yazılımları** ve kendi ihtiyacımız için yazıp herkes faydalansın diye paylaştığımız **açık kaynak araçlar**. Tasarımı da kodu da sunucusu da genelde benim elimden geçiyor.
 
-Berberin randevu sistemi de geliyor önüme, toptancının bayi paneli de. Hepsi her gün açılıp kullanılan şeyler, bir yeri aksasa birinin işi duruyor. Ben de bu yüzden işi teslim edince kenara çekilmiyorum, sonrasında da başında duruyorum.
+Berberin randevu sistemi de geliyor önüme, teknik servisin takip paneli de. Hepsi her gün açılıp kullanılan şeyler, bir yeri aksasa birinin işi duruyor. Ben de bu yüzden kurup kenara çekilmiyorum, sonrasında da başında duruyorum.
 
 <div align="center">
 
-| 📅 **2018** | 🧩 **50+** | 🏪 **300+** | ⏱️ **Aynı gün** |
+| 📅 **2018** | 📦 **15** | 🏪 **300+** | 🌱 **6** |
 |:---:|:---:|:---:|:---:|
-| ilk müşteriden beri | işletmeye özel yazılım | işletme hazır yazılımlarımı kullanıyor | mesajlara dönüş |
+| ilk müşteriden beri | hazır iş yazılımı | işletme hazır yazılımlarımı kullanıyor | açık kaynak depo |
 
 </div>
+
+### 🌱 Açık kaynak
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[🛡️ hkasoft-spam-filter](https://github.com/KaanHka/hkasoft-spam-filter)**  
+cPanel/WHM sunucuları için Rspamd tabanlı spam ve zararlı yazılım filtresi. Exim'in önünde karar verir; karantina, kurallar, öğrenme ve WHM/cPanel/Webmail panelleri hazır. Türkçe spam için ayarlı. AGPL-3.0 · [tanıtım sayfası](https://hkasoft.com/spam-filtresi)
+
+<a href="https://github.com/KaanHka/hkasoft-spam-filter"><img src="https://raw.githubusercontent.com/KaanHka/hkasoft-spam-filter/main/docs/gorseller/tr-pano.png" alt="HKASOFT Spam Filter WHM paneli" width="100%"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[🖲️ webkonsol](https://github.com/KaanHka/webkonsol)**  
+Sunucudaki Claude Code'u tarayıcıdan ve telefondan yönetmek için yazdım. Canlı sohbet, iş panosu, web terminali, bildirimler. Saf Python, kendi sunucunda çalışır. MIT
+
+<a href="https://github.com/KaanHka/webkonsol"><img src="https://raw.githubusercontent.com/KaanHka/webkonsol/main/docs/karsilama.png" alt="Webkonsol karşılama ekranı" width="100%"></a>
+
+↳ **[mackonsol](https://github.com/KaanHka/mackonsol)** (macOS) ve **[winkonsol](https://github.com/KaanHka/winkonsol)** (Windows): bilgisayarı Webkonsol'a cihaz olarak bağlar, Claude Code orada çalışır. Rust + Tauri.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[🔧 teknik-servis-yonetim](https://github.com/KaanHka/teknik-servis-yonetim)**  
+Tamirhaneler için servis takip sistemi. Müşteri cihazının durumunu kendisi sorgular; arkada CRM, stok, finans, fatura ve SMS bildirimi. PHP + MySQL · MIT
+
+</td>
+<td valign="top">
+
+**[🛍️ wordpress-custom-panel](https://github.com/KaanHka/wordpress-custom-panel)**  
+WooCommerce mağazaları için wp-admin'in yerine geçen hızlı yönetim paneli; kargo takibi, güvenlik ve performans eklentileriyle. MIT
+
+</td>
+</tr>
+</table>
+
+<sub>Hepsinin listesi: [hkasoft.com/acik-kaynak](https://hkasoft.com/acik-kaynak). Issue ve PR'lara açığım.</sub>
 
 ### 🛠️ Neler yapıyorum
 
@@ -32,28 +74,14 @@ Berberin randevu sistemi de geliyor önüme, toptancının bayi paneli de. Hepsi
 <tr>
 <td width="50%" valign="top">
 
-**💻 Özel yazılım**  
-Müşteri gelir "şöyle bir şey lazım ama hazırı yok" der, oturur konuşuruz. Gerisini ben hallederim, ilk taslaktan yayına kadar.
+**📦 Hazır iş yazılımları**  
+Teknik servis takibinden QR menüye, randevudan bayi siparişine kadar 15 hazır yazılımım var, hepsinin canlı demosu [hkasoft.com/yazilimlar](https://hkasoft.com/yazilimlar)'da. Kuaför de kullanıyor, toptancı da, dershane de. Her işletmeye biraz ayar çekip açıyorum.
 
 </td>
 <td width="50%" valign="top">
 
-**📦 Hazır iş yazılımları**  
-Teknik servis takibinden QR menüye, randevudan bayi siparişine kadar bir sürü hazır yazılımım var. Kuaför de kullanıyor, toptancı da, dershane de. Her işletmeye biraz ayar çekip açıyorum.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**🛒 Web sitesi ve e-ticaret**  
-Kurumsal site de yaparım, sanal POS'u, kargosu, faturası bağlı mağaza da. Berberin sitesiyle kebapçının sitesi aynı olmuyor, her birine ayrı kafa yoruyorum.
-
-</td>
-<td valign="top">
-
-**📱 Mobil uygulama**  
-iOS'u da Android'i de tek koddan çıkarıyorum. Uygulama işin görünen kısmı, arkasındaki API'yle panel de bende.
+**💻 Gerekirse özel**  
+Hazırı yetmiyorsa oturur konuşuruz: ek modül, ayrı panel, mobil uygulama, mağaza entegrasyonu. İlk taslaktan yayına kadar ben hallederim.
 
 </td>
 </tr>
@@ -139,40 +167,21 @@ Arkadaşlarla buluşmaya da telefonda webkonsol açık gidiyorum. Ne olur ne olm
 <img src="https://streak-stats.demolab.com/?user=KaanHka&theme=tokyonight&hide_border=true&background=0f2027&ring=2C9BC4&fire=2C9BC4&currStreakLabel=2C9BC4&locale=tr" alt="GitHub serisi">
 </div>
 
-### 🌱 Açık kaynak
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**[🖲️ webkonsol](https://github.com/KaanHka/webkonsol)**  
-Sunucudaki Claude Code'u telefondan yönetmek için yazdım. Canlı sohbet, iş panosu, web terminali, Telegram botu. Saf Python, kendi sunucunda çalışır.
-
-</td>
-<td width="33%" valign="top">
-
-**[🔧 teknik-servis-yonetim](https://github.com/KaanHka/teknik-servis-yonetim)**  
-Tamirhaneler için servis takip sistemi. Müşteri cihazının durumunu kendisi sorgular; arkada CRM, stok, finans ve fatura.
-
-</td>
-<td width="33%" valign="top">
-
-**[🛍️ wordpress-custom-panel](https://github.com/KaanHka/wordpress-custom-panel)**  
-WooCommerce mağazaları için ayrı bir yönetim paneli ve performans/güvenlik eklentileri.
-
-</td>
-</tr>
-</table>
-
 ### 📬 Ulaşmak için
 
-Bir projen varsa ya da sadece bir şey sormak istiyorsan [iletisim@hkasoft.com](mailto:iletisim@hkasoft.com) adresine mail atabilir ya da [hkasoft.com](https://hkasoft.com) üzerinden yazabilirsin. Genelde aynı gün dönerim; çay da benden ☕
+Hazır yazılımlardan biri işine yarayacaksa, açık kaynak tarafında bir sorun ya da fikrin varsa ya da sadece bir şey sormak istiyorsan [iletisim@hkasoft.com](mailto:iletisim@hkasoft.com) adresine mail atabilir ya da [hkasoft.com](https://hkasoft.com) üzerinden yazabilirsin. Genelde aynı gün dönerim; çay da benden ☕
 
 <details>
 <summary>🇬🇧 In English</summary>
 <br>
 
-I'm Kaan, a developer and sysadmin from Istanbul. Since 2018 I've been building websites, e-commerce stores, mobile apps and custom software for small businesses under [HKASOFT](https://hkasoft.com). Ready-made apps of mine are used by 300+ businesses, and I've built custom systems for 50+. I also run the Linux servers, VPNs and networks they live on, and build mobile apps on top. I work with Claude Code, Hermes, OpenCode, OpenRouter and dozens of other AI APIs, wiring them into real products; [webkonsol](https://github.com/KaanHka/webkonsol) is one of those experiments.
+I'm Kaan, a developer and sysadmin from Istanbul. I founded [HKASOFT](https://hkasoft.com) in 2018. We build ready-to-install business software (15 apps, used by 300+ businesses: repair shop tracking, QR menus, booking, dealer ordering and more) and share the tools we write for ourselves as open source:
+
+- [hkasoft-spam-filter](https://github.com/KaanHka/hkasoft-spam-filter): Rspamd-based spam and malware filter for cPanel/WHM servers (AGPL-3.0)
+- [webkonsol](https://github.com/KaanHka/webkonsol): self-hosted web UI for Claude Code, with [mackonsol](https://github.com/KaanHka/mackonsol) and [winkonsol](https://github.com/KaanHka/winkonsol) desktop companions (MIT)
+- [teknik-servis-yonetim](https://github.com/KaanHka/teknik-servis-yonetim) and [wordpress-custom-panel](https://github.com/KaanHka/wordpress-custom-panel) (MIT)
+
+I also run the Linux servers and networks this all lives on, and work daily with Claude Code, Hermes, OpenCode and OpenRouter.
 
 </details>
 
