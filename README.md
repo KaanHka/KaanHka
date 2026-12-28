@@ -29,16 +29,25 @@ Berberin randevu sistemi de geliyor önüme, teknik servisin takip paneli de. He
 
 ### 🌱 Açık kaynak
 
+#### 🛡️ Yeni: [HKASOFT Spam Filter](https://github.com/KaanHka/hkasoft-spam-filter)
+
+cPanel/WHM sunucuları için açık kaynak spam ve zararlı yazılım filtresi. cPanel'in kendi SpamAssassin'i karantina ve rapor vermiyor, harici servislerde posta başka şirketin sunucusundan geçiyor ve hesap başına para ödeniyor. Kendi ihtiyacımız için ikisinin arasında bir şey yazdık: filtre sunucunun kendisinde çalışıyor. Sonra herkes faydalansın diye açık kaynak yaptık.
+
+- **Exim'in önünde Rspamd:** Bayes, fuzzy imza ve kurallarla puanlar, ClamAV ile ek tarar
+- **Karantina ve kurallar:** şüpheli posta kullanıcıya kaybolmadan karantinaya düşer; gönderen, konu, ülke, ASN, ek türüne göre kural
+- **Paneller:** WHM (sunucu yöneticisi), cPanel (hesap sahibi) ve Webmail için ayrı ekranlar, Türkçe ve İngilizce
+- **Öğrenme:** "spam / spam değil" işaretleri filtreyi eğitir; isteğe bağlı merkez sunucuyla fuzzy imza paylaşımı
+- **Kurulum:** GPG imzalı RPM, WHM'den tek tık güncelleme · AGPL-3.0
+
+<p align="center">
+<a href="https://github.com/KaanHka/hkasoft-spam-filter"><img src="https://raw.githubusercontent.com/KaanHka/hkasoft-spam-filter/main/docs/gorseller/tr-pano.png" alt="HKASOFT Spam Filter WHM paneli" width="88%"></a><br>
+<sub><a href="https://github.com/KaanHka/hkasoft-spam-filter">Depo</a> · <a href="https://hkasoft.com/spam-filtresi">Tanıtım sayfası</a> · <a href="https://github.com/KaanHka/hkasoft-spam-filter/blob/main/README.en.md">English</a></sub>
+</p>
+
+#### Diğerleri
+
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**[🛡️ hkasoft-spam-filter](https://github.com/KaanHka/hkasoft-spam-filter)**  
-cPanel/WHM sunucuları için Rspamd tabanlı spam ve zararlı yazılım filtresi. Exim'in önünde karar verir; karantina, kurallar, öğrenme ve WHM/cPanel/Webmail panelleri hazır. Türkçe spam için ayarlı. AGPL-3.0 · [tanıtım sayfası](https://hkasoft.com/spam-filtresi)
-
-<a href="https://github.com/KaanHka/hkasoft-spam-filter"><img src="https://raw.githubusercontent.com/KaanHka/hkasoft-spam-filter/main/docs/gorseller/tr-pano.png" alt="HKASOFT Spam Filter WHM paneli" width="100%"></a>
-
-</td>
 <td width="50%" valign="top">
 
 **[🖲️ webkonsol](https://github.com/KaanHka/webkonsol)**  
