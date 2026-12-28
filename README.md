@@ -15,7 +15,7 @@
 
 ### 🙋‍♂️ Kısaca ben
 
-İstanbul'dayım. 2018'de [HKASOFT](https://hkasoft.com)'u kurdum. İşimiz iki ayaklı: işletmeler için **kurulmaya hazır iş yazılımları** ve kendi ihtiyacımız için yazıp herkes faydalansın diye paylaştığımız **açık kaynak araçlar**. Tasarımı da kodu da sunucusu da genelde benim elimden geçiyor.
+İstanbul'dayım. 2018'de [HKASOFT](https://hkasoft.com)'u kurdum. İşim iki ayaklı: işletmeler için **kurulmaya hazır iş yazılımları** ve kendi ihtiyacım için yazıp herkes faydalansın diye paylaştığım **açık kaynak araçlar**. Tasarımı da kodu da sunucusu da genelde benim elimden geçiyor.
 
 Berberin randevu sistemi de geliyor önüme, teknik servisin takip paneli de. Hepsi her gün açılıp kullanılan şeyler, bir yeri aksasa birinin işi duruyor. Ben de bu yüzden kurup kenara çekilmiyorum, sonrasında da başında duruyorum.
 
@@ -31,7 +31,7 @@ Berberin randevu sistemi de geliyor önüme, teknik servisin takip paneli de. He
 
 #### 🛡️ Yeni: [HKASOFT Spam Filter](https://github.com/KaanHka/hkasoft-spam-filter)
 
-cPanel/WHM sunucuları için açık kaynak spam ve zararlı yazılım filtresi. cPanel'in kendi SpamAssassin'i karantina ve rapor vermiyor, harici servislerde posta başka şirketin sunucusundan geçiyor ve hesap başına para ödeniyor. Kendi ihtiyacımız için ikisinin arasında bir şey yazdık: filtre sunucunun kendisinde çalışıyor. Sonra herkes faydalansın diye açık kaynak yaptık.
+cPanel/WHM sunucuları için açık kaynak spam ve zararlı yazılım filtresi. cPanel'in kendi SpamAssassin'i karantina ve rapor vermiyor, harici servislerde posta başka şirketin sunucusundan geçiyor ve hesap başına para ödeniyor. Kendi ihtiyacım için ikisinin arasında bir şey yazdım: filtre sunucunun kendisinde çalışıyor. Sonra herkes faydalansın diye açık kaynak yaptım.
 
 - **Exim'in önünde Rspamd:** Bayes, fuzzy imza ve kurallarla puanlar, ClamAV ile ek tarar
 - **Karantina ve kurallar:** şüpheli posta kullanıcıya kaybolmadan karantinaya düşer; gönderen, konu, ülke, ASN, ek türüne göre kural
@@ -184,7 +184,7 @@ Hazır yazılımlardan biri işine yarayacaksa, açık kaynak tarafında bir sor
 <summary>🇬🇧 In English</summary>
 <br>
 
-I'm Kaan, a developer and sysadmin from Istanbul. I founded [HKASOFT](https://hkasoft.com) in 2018. We build ready-to-install business software (15 apps, used by 300+ businesses: repair shop tracking, QR menus, booking, dealer ordering and more) and share the tools we write for ourselves as open source:
+I'm Kaan, a developer and sysadmin from Istanbul. I founded [HKASOFT](https://hkasoft.com) in 2018. I build ready-to-install business software (15 apps, used by 300+ businesses: repair shop tracking, QR menus, booking, dealer ordering and more) and share the tools I write for my own needs as open source:
 
 - [hkasoft-spam-filter](https://github.com/KaanHka/hkasoft-spam-filter): Rspamd-based spam and malware filter for cPanel/WHM servers (AGPL-3.0)
 - [webkonsol](https://github.com/KaanHka/webkonsol): self-hosted web UI for Claude Code, with [mackonsol](https://github.com/KaanHka/mackonsol) and [winkonsol](https://github.com/KaanHka/winkonsol) desktop companions (MIT)
